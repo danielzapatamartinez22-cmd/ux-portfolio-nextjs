@@ -1,0 +1,39 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #FAFAFA;
+  border-bottom: 1px solid #EAEAEA;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #1A1A1A;
+}
+
+.nav a {
+  margin-left: 2rem;
+  color: #666666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #2D5BFF;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .nav {
+    margin-top: 1rem;
+  }
+
+  .nav a {
+    margin: 0 1rem;
+  }
+}

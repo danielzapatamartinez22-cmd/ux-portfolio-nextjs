@@ -1,0 +1,23 @@
+.footer {
+  background-color: #1A1A1A;
+  color: #FAFAFA;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.content p {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.links a {
+  color: #FAFAFA;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #2D5BFF;
+}

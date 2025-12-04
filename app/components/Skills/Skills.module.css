@@ -1,0 +1,47 @@
+.skills {
+  padding: 4rem 2rem;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1A1A1A;
+  margin-bottom: 3rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.column {
+  background-color: #FFFFFF;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: #2D5BFF;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #2D5BFF;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  color: #666666;
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
